@@ -1,5 +1,5 @@
 # Version-control-repository
-Main branch modification
+Login branch modification
 ## Description
 This project demonstrates Git basics.
 
